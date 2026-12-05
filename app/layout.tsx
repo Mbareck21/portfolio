@@ -22,13 +22,13 @@ const plexMono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://portfolio-drab-nine-66.vercel.app"),
-  title: "Lemine Mbareck | Data Engineer & Full-Stack Developer",
+  title: "Lemine Mbareck | Web Developer & Data Engineer",
   description:
-    "Data engineer and full-stack developer in Fayetteville, AR. I build data pipelines with Snowflake, SQL, Python, and Power BI, and ship web apps with TypeScript, React, Next.js, and MongoDB.",
+    "Web developer and data engineer in Fayetteville, AR, trained as a journalist. I build accessible, search-ready websites with HTML, CSS, JavaScript, React, and Next.js, and data pipelines with Snowflake, SQL, Python, and Power BI.",
   openGraph: {
-    title: "Lemine Mbareck | Data Engineer & Full-Stack Developer",
+    title: "Lemine Mbareck | Web Developer & Data Engineer",
     description:
-      "Data engineer and full-stack developer building data pipelines with Snowflake, SQL, and Python, and web apps with TypeScript, React, Next.js, and MongoDB.",
+      "Web developer and data engineer, trained as a journalist. Accessible, search-ready websites with React and Next.js, and data pipelines with Snowflake, SQL, and Python.",
     url: "/",
     siteName: "Lemine Mbareck",
     images: ["/images/profile.jpg"],

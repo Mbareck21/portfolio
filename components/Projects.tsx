@@ -14,7 +14,7 @@ const projects: Project[] = [
     title: "CD Freight",
     subtitle: "Relay freight marketplace",
     description:
-      "A carrier-first freight marketplace. Shippers post loads and carriers book them in one tap. Long hauls split into relay legs at hubs, and a tour planner chains legs so drivers finish the day at home. Separate portals for drivers, dispatchers, shippers, and admins, with Stripe Connect payments and live relay tracking.",
+      "A carrier-first freight marketplace. Shippers post loads and carriers book them in one tap. Long hauls split into relay legs at hubs, and a tour planner chains legs so drivers finish the day at home. Separate portals for drivers, dispatchers, shippers, and admins, with Stripe Connect payments and live relay tracking. The public site ships with search metadata, an XML sitemap, and robots rules that keep private pages out of search, plus ARIA labels, visible keyboard focus, and a reduced-motion mode.",
     technologies: ["Next.js 16", "React 19", "TypeScript", "MongoDB", "Stripe Connect"],
     liveUrl: "https://cdfreight.com",
   },
@@ -22,7 +22,7 @@ const projects: Project[] = [
     title: "Quest",
     subtitle: "Adaptive learning app",
     description:
-      "A grade 4 practice app for words, reading, and math that my son uses every day. It has spaced repetition, adaptive math difficulty, and AI-generated reading passages, and it installs on Android as a PWA.",
+      "A grade 4 practice app for words, reading, and math that I use to teach my son every day. It has spaced repetition, adaptive math difficulty, and AI-generated reading passages, and it installs on Android as a PWA.",
     technologies: ["Next.js 16", "TypeScript", "MongoDB", "Groq"],
     liveUrl: "https://edu-app-beta-eight.vercel.app",
     codeUrl: "https://github.com/Mbareck21/Edu-app",

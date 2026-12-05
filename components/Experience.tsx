@@ -64,24 +64,27 @@ const experience = [
     period: "2011 - 2018",
     location: "Nouakchott, Mauritania",
     bullets: [
-      "Curated and analyzed information for executive briefings to the President's Chief of Staff; managed confidential, deadline-driven communications under strict protocol.",
+      "Drafted and edited official press releases, speeches, and public statements for the Office of the Presidency.",
+      "Coordinated press conferences, briefings, and interviews with national and international media.",
+      "Monitored media coverage and public sentiment, and briefed the President's Chief of Staff on what it showed.",
     ],
   },
 ];
 
 const education = [
   {
-    title: "M.A., Media Studies",
-    institution: "University of Arkansas",
+    title: "M.A., Journalism",
+    institution: "University of Arkansas, School of Journalism and Strategic Media",
     period: "2019",
     description:
-      "Fulbright Scholar, U.S. Department of State (2017-2019). Thesis: computational sentiment analysis of political speech and news coverage using R and NLP.",
+      "Fulbright Scholar, U.S. Department of State (2017-2019). Thesis: computational content analysis of political speech and news coverage, using Twitter and news APIs, text mining, and sentiment analysis in R.",
   },
   {
-    title: "B.A., Journalism",
+    title: "B.A., Journalism (New Media concentration)",
     institution: "University of Manouba, Tunisia",
     period: "2011",
-    description: "",
+    description:
+      "Studied on a national government scholarship after placing first in Mauritania's 2007 baccalaureate exam. New media curriculum: news packages for web, video, and audio published through a CMS, HTML and CSS for newsroom publishing, copyediting, and source verification.",
   },
 ];
 

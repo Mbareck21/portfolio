@@ -2,10 +2,13 @@ import { SectionHeader } from "./SectionHeader";
 
 const categories = [
   {
-    title: "Software Engineering",
+    title: "Web Development",
     skills: [
-      "TypeScript & JavaScript",
-      "React & Next.js (App Router)",
+      "HTML, CSS & JavaScript",
+      "TypeScript, React & Next.js (App Router)",
+      "Responsive, mobile-first layouts",
+      "Accessibility (ARIA, keyboard focus, reduced motion)",
+      "SEO (metadata, Open Graph, sitemaps, robots rules)",
       "Node.js & REST APIs",
       "MongoDB & Mongoose",
       "Stripe Connect payments",
@@ -30,15 +33,16 @@ const categories = [
       "Power BI & DAX",
       "Data storytelling & executive reporting",
       "KPI definition & root cause analysis",
-      "R (tidyverse, text mining)",
+      "Content analysis & text mining (R, APIs)",
       "Agentic AI / LLM integration",
       "RAG & LangChain",
       "Streamlit",
     ],
   },
   {
-    title: "Leadership & Business",
+    title: "Leadership & Communication",
     skills: [
+      "Plain-language writing & editing",
       "Team leadership & talent development",
       "Cross-functional stakeholder management",
       "Program & project management",
@@ -56,7 +60,7 @@ export function Skills() {
         <SectionHeader
           index="01"
           title="Skills"
-          lede="I work in two tracks, full-stack development and data engineering, backed by five years of leading teams."
+          lede="I build websites and data pipelines, and I write. Before tech, I spent six years in nonprofits, leading teams and advocating for vulnerable communities."
         />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12">
